@@ -13,16 +13,21 @@ A hands-on repository for building strong Playwright automation skills with Type
 
 ```bash
 npm install
-npx playwright install chromium
+npx playwright install
 ```
+
+The browser installation command downloads the browser binaries used by the configured Chromium, Firefox, and WebKit projects.
 
 ### Run the tests
 
 ```bash
-npm test                 # Run tests in headless mode
-npm run test:headed      # Run tests with a visible browser
-npm run test:ui          # Open Playwright UI mode
-npm run test:report      # Open the latest HTML report, when generated
+npm test                              # Run all configured browser projects
+npx playwright test --project=chromium
+npx playwright test --project=firefox
+npx playwright test --project=webkit
+npm run test:headed                   # Run tests with a visible browser
+npm run test:ui                       # Open Playwright UI mode
+npm run test:report                   # Open the latest HTML report, when generated
 ```
 
 ## Targeting another environment
